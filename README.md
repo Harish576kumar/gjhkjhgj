@@ -1,0 +1,1 @@
+# gjhkjhgj![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&color=36BCF7&center=true&vCenter=true&width=435&lines=Hello+World!+👋;I'm+a+student+developer;Welcome+to+my+GitHub!+🚀)
